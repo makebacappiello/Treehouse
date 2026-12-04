@@ -43,3 +43,6 @@ You can even follow along from within this folder so you don't need to create an
 ## Bring your questions
 
 If something in these files doesn't make sense, or you're curious about something we didn't cover, write it down and bring it to the Q&A at the end.
+
+this is just a treehouse pic for unit 10!
+<img width="1216" height="761" alt="Student pagination" src="https://github.com/user-attachments/assets/9a224fc7-bafa-4be2-8db0-cc990807ce5a" />
