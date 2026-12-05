@@ -50,4 +50,4 @@ If something in these files doesn't make sense, or you're curious about somethin
 
 ## Add lesson unto this plan.
 
-> > > > > > > 72c3585 (added a pic)
+This repo is for all my files completed through team treehouse
