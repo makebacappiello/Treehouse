@@ -51,3 +51,5 @@ If something in these files doesn't make sense, or you're curious about somethin
 ## Add lesson unto this plan.
 
 This repo is for all my files completed through team treehouse
+
+Checkout my information that I have not recalled placing on the remote branch - www.teamtreehouse.com/makeba
