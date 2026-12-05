@@ -53,3 +53,5 @@ If something in these files doesn't make sense, or you're curious about somethin
 This repo is for all my files completed through team treehouse
 
 Checkout my information that I have not recalled placing on the remote branch - www.teamtreehouse.com/makeba
+
+New edition to the correct branch.
